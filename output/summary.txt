@@ -1,0 +1,10 @@
+SMART WASTE SEGREGATION AUDIT SUMMARY
+-------------------------------------
+Total input entries: 5
+Entries flagged for attention: 0
+Classified waste weight: 4.60 kg
+Recyclable material weight: 2.90 kg
+
+Note: Duplicate entries are excluded from category totals.
+Mixed/unknown items are sent for manual review.
+Compliance is calculated only from classifiable entries with a known reported category.

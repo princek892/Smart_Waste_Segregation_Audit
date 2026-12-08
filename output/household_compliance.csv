@@ -1,0 +1,4 @@
+household_id,evaluated_entries,correct_entries,incorrect_entries,manual_review_entries,compliance_percent
+H001,2,2,0,0,100.00
+H002,2,2,0,0,100.00
+H003,1,1,0,0,100.00
